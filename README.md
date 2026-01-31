@@ -1,79 +1,80 @@
----Installation Guide
+## Installation Guide
 
 This project consists of two main folders:
 
-1.Backend: A Python Flask API for managing products
+- **Frontend**: A React Native (Expo) mobile application
+- **Backend**: A Python Flask API for managing products
 
-2.Frontend: A React Native (Expo) mobile application
+### Prerequisites
 
----Prerequisites
+- Node.js and npm installed on your machine.
+- Python and pip installed on your machine.
+- Expo CLI and Git installed on your machine.
 
-Make sure you have the following installed:
 
-1.Node.js and npm
+### Step 1: Clone the Repository
 
-2.Python and pip
+First, clone the repository to your local machine.
 
-3.Expo CLI
+```sh
+git clone https://github.com/VintaHarshitha/valetdesk-react-native-app.git
+cd valetdesk-react-native-app
+```
 
-4.Git
 
-Step 1: Clone the Repository
 
---Clone the repository to your local machine.
+### Step 2 : Set Up the Backend
 
-1.git clone https://github.com/yourusername/valetdesk-react-native-app.git
+1. Navigate to the `Backend` folder and install the required Python packages.
 
-2.cd valetdesk-react-native-app
+    ```sh
+    cd ../Backend
+    pip install flask flask-cors
+    ```
 
-Step 2: Set Up the Backend
+2. Run the Flask Server.
 
---Navigate to the backend folder and install dependencies.
+    ```sh
+    python app.py
+    ```
 
-1.cd backend
+3. Backend will run on:
+    ```sh
+   http://192.168.1.13:5000
+    ```
 
-2.pip install flask flask-cors
 
---Run the Flask server:
 
-python app.py
+### Step 3 : Set Up the Frontend
 
-Backend will run on:
 
-http://192.168.1.13:5000
+1. Navigate to the `Frontend` folder.
 
---Backend APIs
+    ```sh
+    cd ../valetdesk-app
+    npm install
+    ```
 
-GET    /products        -> Fetch all products  
+2. Run the Expo app.
 
-GET    /products/<id>   -> Fetch single product  
+    ```sh
+    npm start
+    ```
 
-POST   /products        -> Add new product  
+3. Then:
 
-Step 3: Set Up the Frontend
-
---Navigate to the frontend folder:
-
-cd ../valetdesk-app
-
-npm install
-
---Run the Expo app:
-
-npm start
-
---Then:
-
+```sh
 Press a for Android emulator
 
 Press i for iOS simulator
 
 Or scan QR code using Expo Go app
+```
 
-Step 4: Test the Application
+### Step 4 : Test the Application
 
---You should see:
-
+1. You should see:
+```sh
 Product list with images
 
 Tap a product → detailed page with long description
@@ -81,3 +82,4 @@ Tap a product → detailed page with long description
 Add new product using form
 
 Images loaded from Cloudinary
+```
