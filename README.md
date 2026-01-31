@@ -81,5 +81,4 @@ Tap a product → detailed page with long description
 
 Add new product using form
 
-Images loaded from Cloudinary
 ```
